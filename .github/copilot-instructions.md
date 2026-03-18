@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements: ROOT bilingual website, Next.js, shadcn/ui-style components, Tailwind CSS.
+- [x] Scaffold the Project: Next.js App Router scaffold created in a temporary folder and copied into the current workspace because `.github` already existed.
+- [x] Customize the Project: Implemented the ROOT visual system, localized routes, content sections, UI components and member-area shell.
+- [x] Install Required Extensions: No extensions were required by the setup information.
+- [x] Compile the Project: Workspace diagnostics are clean and the dev server compiles successfully.
+- [x] Create and Run Task: Added and launched the `ROOT Yoga: dev` task.
+- [x] Launch the Project: The app is running locally on port 3000.
+- [x] Ensure Documentation is Complete: README updated and this file cleaned of template comments.
